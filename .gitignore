@@ -1,0 +1,33 @@
+# ----- secrets -----
+.env
+.env.local
+*.pem
+*.key
+*.crt
+*-pat.txt
+secrets/
+
+# ----- working data (絶対に push しない) -----
+# 本物の user list / 招待ログ / API レスポンスは全部 ignore。
+# sample fixture (samples/*.sample.*) だけは commit してよい。
+*.csv
+*.json
+!samples/*.sample.csv
+!samples/*.sample.json
+
+logs/
+out/
+tmp/
+work/
+
+# ----- python -----
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ----- editor -----
+.vscode/
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,20 @@
+[
+  {
+    "login": "alice",
+    "email": "alice@example.com",
+    "name": "Alice Anderson",
+    "role": "member"
+  },
+  {
+    "login": "dave",
+    "email": "dave@example.com",
+    "name": "Dave Davis",
+    "role": "admin"
+  },
+  {
+    "login": "grace",
+    "email": "grace@example.com",
+    "name": "Grace Garcia",
+    "role": "member"
+  }
+]

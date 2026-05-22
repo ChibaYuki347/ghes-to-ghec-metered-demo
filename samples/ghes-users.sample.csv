@@ -1,0 +1,11 @@
+login,email,name,role,suspended,last_active_at
+alice,alice@example.com,Alice Anderson,user,false,2026-05-20
+bob,bob@example.com,Bob Brown,user,false,2026-05-19
+carol,carol@example.com,Carol Chen,user,false,2026-05-18
+dave,dave@example.com,Dave Davis,admin,false,2026-05-21
+eve,eve@example.com,Eve Evans,user,true,2026-04-01
+frank,frank@example.com,Frank Foster,user,false,2026-05-15
+grace,grace@example.com,Grace Garcia,user,false,2026-05-22
+heidi,heidi@example.com,Heidi Hernandez,user,false,2026-05-10
+ivan,ivan@example.com,Ivan Ito,user,false,2026-05-21
+judy,judy@example.com,Judy Johnson,user,false,2026-05-22
